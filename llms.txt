@@ -1,0 +1,20 @@
+# Sharvari Cosmetics
+
+> Cosmetic shop in Karad, Maharashtra, India, owned by Vaishali Pawar.
+
+## Pages
+- [Home](https://www.example.com/index.html)
+- [About](https://www.example.com/about.html)
+- [Shop](https://www.example.com/shop.html)
+- [Skin Care](https://www.example.com/skincare.html)
+- [Makeup](https://www.example.com/makeup.html)
+- [Hair Care](https://www.example.com/haircare.html)
+- [Fragrances](https://www.example.com/fragrances.html)
+- [Nail Care](https://www.example.com/nail-care.html)
+- [Men's Grooming](https://www.example.com/mens-grooming.html)
+- [Bridal](https://www.example.com/bridal.html)
+- [Offers](https://www.example.com/offers.html)
+- [Beauty Tips](https://www.example.com/beauty-tips.html)
+- [FAQ](https://www.example.com/faq.html)
+- [Contact](https://www.example.com/contact.html)
+- [Privacy Policy](https://www.example.com/privacy-policy.html)
